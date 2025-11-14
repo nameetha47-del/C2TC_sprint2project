@@ -1,0 +1,65 @@
+.customer-list-container {
+  text-align: center;
+  margin: 30px auto;
+}
+
+.customer-list-container h2 {
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.customer-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.customer-card {
+  background-color: #f8f9fa;
+  padding: 20px;
+  width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.customer-card:hover {
+  transform: translateY(-5px);
+}
+
+.customer-name {
+  color: #0078d7;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.card-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+.edit-btn {
+  background-color: #198754;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.no-data {
+  color: gray;
+  font-style: italic;
+}
